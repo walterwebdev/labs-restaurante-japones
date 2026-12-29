@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **Este é um modelo de teste (labs).** O Shari não existe: nome, endereço, telefone, preços, horários e depoimentos são fictícios, e as fotos são ilustrativas. O projeto serve para estudar e experimentar animações e interações na web, não é o site de um restaurante real.
 
+**Ver no ar:** https://walterwebdev.github.io/labs-restaurante-japones/
+
 Landing page com cara de cartaz japonês retrô: cores chapadas que trocam a cada seção, títulos pesados com sombra dura e fotos de comida recortadas por cima.
 
 ![Topo da página: o nome SHARI gigante com a barca de sushi na frente](arquivos/conceito/01-hero-desktop.jpg)
@@ -48,6 +50,8 @@ Para gerar a versão final, na pasta `dist/`:
 ```bash
 npm run build
 ```
+
+A cada push na `main`, o GitHub Actions gera essa versão e publica no GitHub Pages (`.github/workflows/pages.yml`).
 
 ### Atalhos para testar
 
